@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Big / local files (do not upload)
+data/
+outputs/
+*.csv
+*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Optional
+.env
